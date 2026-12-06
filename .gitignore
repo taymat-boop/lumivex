@@ -1,0 +1,21 @@
+# datos de cada usuario (se crean al ejecutar)
+config.json
+config.json.tmp
+engine.log
+engine.pid
+engine.stop
+repair.json
+repair_last.txt
+*.pcap
+*.bak
+*.bak2
+# python
+__pycache__/
+*.pyc
+# capturas con material de terceros: nunca al repositorio
+capture/
+FXRepository*
+# resultado de la compilacion
+build/
+dist/
+*.spec.bak
