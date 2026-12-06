@@ -119,8 +119,8 @@ Ver [CONTRIBUTING.md](CONTRIBUTING.md). Las traducciones y los perfiles de nuevo
 
 ## Apoyar el proyecto / Support
 
-Lumivex es gratuito y de código abierto. Si te resulta útil y quieres apoyar su desarrollo, puedes hacerlo con una donación (ver el botón **Sponsor** del repositorio). Una estrella o un informe de compatibilidad ayudan igual de mucho.
-Lumivex is free and open source. If it is useful to you, you can support development with a donation (see the repository's **Sponsor** button). A star or a compatibility report helps just as much.
+Lumivex es gratuito y de código abierto. Si te resulta útil y quieres apoyar su desarrollo, puedes hacerlo con una donación: **[paypal.me/Taymat882](https://paypal.me/Taymat882)** (también en el botón **Sponsor** del repositorio). Una estrella o un informe de compatibilidad ayudan igual de mucho.
+Lumivex is free and open source. If it is useful to you, you can support development with a donation: **[paypal.me/Taymat882](https://paypal.me/Taymat882)** (also under the repository's **Sponsor** button). A star or a compatibility report helps just as much.
 
 ## Licencia / License
 
